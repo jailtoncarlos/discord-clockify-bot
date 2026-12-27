@@ -8,4 +8,4 @@ services:
       - .env
     volumes:
       - ./:/app
-    restart: always
+    restart: "no"
